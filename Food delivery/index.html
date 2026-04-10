@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodHub - Food Delivery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">🍔 FoodHub</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#restaurants">Restaurants</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="btn btn-secondary">Sign In</button>
+                <button class="btn btn-primary">Order Now</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div>
+            <h1>Hungry? We've Got You</h1>
+            <p>Order from your favorite restaurants and get fast delivery to your door</p>
+            <div class="search-box">
+                <input type="text" placeholder="Search for restaurants or food...">
+                <button>Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3>Fast Delivery</h3>
+            <p>Get your food delivered in 30 minutes or less, guaranteed</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">🏆</div>
+            <h3>Best Restaurants</h3>
+            <p>Choose from thousands of quality restaurants near you</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">💰</div>
+            <h3>Great Deals</h3>
+            <p>Exclusive discounts and offers on every order</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">🔒</div>
+            <h3>Safe & Secure</h3>
+            <p>Your food and payment information is always protected</p>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+        <div class="categories-content">
+            <h2 class="section-title">Browse by Category</h2>
+            <div class="category-grid">
+                <button class="category-btn">🍕 Pizza</button>
+                <button class="category-btn">🍔 Burgers</button>
+                <button class="category-btn">🍜 Noodles</button>
+                <button class="category-btn">🍱 Sushi</button>
+                <button class="category-btn">🥗 Salads</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurants Section -->
+    <section class="restaurants" id="restaurants">
+        <h2 class="section-title">Popular Restaurants</h2>
+        <p class="section-subtitle">Order from the best restaurants in your area</p>
+        <div class="restaurant-grid">
+            <!-- Pizza Restaurant -->
+            <div class="restaurant-card">
+                <div class="restaurant-image pizza">🍕</div>
+                <div class="restaurant-info">
+                    <div class="restaurant-name">Mario's Pizzeria</div>
+                    <div class="restaurant-meta">
+                        <span class="rating">⭐ 4.8</span>
+                        <span>25 mins</span>
+                    </div>
+                    <p class="restaurant-desc">Italian pizza and pasta</p>
+                    <div class="delivery-info">
+                        <span>$3.99 delivery</span>
+                        <span>Min $15</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Burger Restaurant -->
+            <div class="restaurant-card">
+                <div class="restaurant-image burger">🍔</div>
+                <div class="restaurant-info">
+                    <div class="restaurant-name">Burger Paradise</div>
+                    <div class="restaurant-meta">
+                        <span class="rating">⭐ 4.6</span>
+                        <span>20 mins</span>
+                    </div>
+                    <p class="restaurant-desc">Juicy burgers and fries</p>
+                    <div class="delivery-info">
+                        <span>Free delivery</span>
+                        <span>Min $12</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sushi Restaurant -->
+            <div class="restaurant-card">
+                <div class="restaurant-image sushi">🍱</div>
+                <div class="restaurant-info">
+                    <div class="restaurant-name">Sushi Deluxe</div>
+                    <div class="restaurant-meta">
+                        <span class="rating">⭐ 4.9</span>
+                        <span>30 mins</span>
+                    </div>
+                    <p class="restaurant-desc">Fresh sushi and rolls</p>
+                    <div class="delivery-info">
+                        <span>$5.99 delivery</span>
+                        <span>Min $20</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chinese Restaurant -->
+            <div class="restaurant-card">
+                <div class="restaurant-image">🥡</div>
+                <div class="restaurant-info">
+                    <div class="restaurant-name">Wok Express</div>
+                    <div class="restaurant-meta">
+                        <span class="rating">⭐ 4.5</span>
+                        <span>25 mins</span>
+                    </div>
+                    <p class="restaurant-desc">Chinese takeout classics</p>
+                    <div class="delivery-info">
+                        <span>$2.99 delivery</span>
+                        <span>Min $10</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mexican Restaurant -->
+            <div class="restaurant-card">
+                <div class="restaurant-image">🌮</div>
+                <div class="restaurant-info">
+                    <div class="restaurant-name">Taco Fiesta</div>
+                    <div class="restaurant-meta">
+                        <span class="rating">⭐ 4.7</span>
+                        <span>22 mins</span>
+                    </div>
+                    <p class="restaurant-desc">Authentic Mexican food</p>
+                    <div class="delivery-info">
+                        <span>$3.49 delivery</span>
+                        <span>Min $14</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Indian Restaurant -->
+            <div class="restaurant-card">
+                <div class="restaurant-image">🍛</div>
+                <div class="restaurant-info">
+                    <div class="restaurant-name">Spice Route</div>
+                    <div class="restaurant-meta">
+                        <span class="rating">⭐ 4.8</span>
+                        <span>28 mins</span>
+                    </div>
+                    <p class="restaurant-desc">Indian curry and breads</p>
+                    <div class="delivery-info">
+                        <span>$4.99 delivery</span>
+                        <span>Min $18</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="about">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About FoodHub</h4>
+                <p>We connect you with the best restaurants and deliver delicious food right to your door, fast and fresh.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#about">Careers</a></li>
+                    <li><a href="#about">Press</a></li>
+                    <li><a href="#about">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#about">Help Center</a></li>
+                    <li><a href="#about">Contact Us</a></li>
+                    <li><a href="#about">Feedback</a></li>
+                    <li><a href="#about">Status</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#about">Terms & Conditions</a></li>
+                    <li><a href="#about">Privacy Policy</a></li>
+                    <li><a href="#about">Cookie Policy</a></li>
+                    <li><a href="#about">Accessibility</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 FoodHub. All rights reserved. Delivering happiness to your door.</p>
+        </div>
+    </footer>
+</body>
+</html>
